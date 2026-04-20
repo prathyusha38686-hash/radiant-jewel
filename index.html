@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RadiantJewels</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">Radiant Jewel</div>
+      <nav class="main-nav">
+        <a href="#collections">Collections</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="button button-primary" href="#shop">Shop Now</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <span class="eyebrow">Luxury Jewelry</span>
+          <h1>Shine with handcrafted elegance</h1>
+          <p>Discover timeless, modern pieces made for every occasion and every style.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#collections">Browse Collection</a>
+            <a class="button button-secondary" href="#about">Learn More</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-card">
+            <div class="hero-card-badge">New Season</div>
+            <h2>Golden Halo Ring</h2>
+            <p>Elegant fine jewelry with polished, minimal details.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="collections" class="collections container">
+      <div class="section-heading">
+        <span class="eyebrow">Featured Collections</span>
+        <h2>Popular picks</h2>
+      </div>
+      <div class="grid cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=80" alt="Necklace collection">
+          <div class="card-body">
+            <h3>Signature Necklaces</h3>
+            <p>Delicate pendants and bold chains designed to elevate day and night looks.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80" alt="Bracelet collection">
+          <div class="card-body">
+            <h3>Statement Bracelets</h3>
+            <p>Layered textures and sparkling finishes for a premium wrist stack.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519669556874-8f30388c9a92?auto=format&fit=crop&w=900&q=80" alt="Earrings collection">
+          <div class="card-body">
+            <h3>Elegant Earrings</h3>
+            <p>Classic hoops, studs, and drop earrings made for everyday luxury.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="about container">
+      <div class="about-grid">
+        <div class="about-copy">
+          <span class="eyebrow">Craftsmanship</span>
+          <h2>Jewelry that feels personal</h2>
+          <p>Each piece is created in small batches using premium metals and ethically sourced gemstones.</p>
+          <ul class="feature-list">
+            <li>Free worldwide shipping</li>
+            <li>30-day returns</li>
+            <li>Lifetime polishing service</li>
+          </ul>
+        </div>
+        <div class="about-image">
+          <img src="https://images.unsplash.com/photo-1502136969935-8d0e0bd5cb9b?auto=format&fit=crop&w=900&q=80" alt="Jewelry craftsmanship">
+        </div>
+      </div>
+    </section>
+
+    <section id="shop" class="cta container">
+      <div class="cta-copy">
+        <h2>Find your next signature piece</h2>
+        <p>Limited edition styles and essential wardrobe staples are available now.</p>
+      </div>
+      <a class="button button-primary" href="#collections">Start Styling</a>
+    </section>
+  </main>
+
+  <section id="contact" class="contact container">
+    <div class="section-heading">
+      <span class="eyebrow">Enquiry</span>
+      <h2>Ask our jewelry assistant</h2>
+    </div>
+    <p>Chat with our assistant or call us at <a href="tel:8121575039">8121575039</a> for direct help.</p>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>© 2026 Radiant Jewel. Designed to sparkle on every occasion.</p>
+      <div class="footer-links">
+        <a href="#collections">Collections</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="chat-widget" id="chatWidget">
+    <button class="chat-toggle" id="chatToggle">Chat with us</button>
+    <div class="chat-panel" id="chatPanel" aria-hidden="true">
+      <div class="chat-header">
+        <div>
+          <strong>Radiant Jewel Bot</strong>
+          <p>Enquire on <a href="tel:8121575039">8121575039</a></p>
+        </div>
+        <button class="chat-close" id="chatClose" aria-label="Close chat">×</button>
+      </div>
+      <div class="chat-messages" id="chatMessages">
+        <div class="message bot">Hi! Ask me about our collections, shipping, or the best gift for her.</div>
+      </div>
+      <form class="chat-form" id="chatForm">
+        <input type="text" id="chatInput" placeholder="Type your enquiry..." aria-label="Chat input">
+        <button class="button button-primary" type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const chatToggle = document.getElementById('chatToggle');
+    const chatPanel = document.getElementById('chatPanel');
+    const chatClose = document.getElementById('chatClose');
+    const chatForm = document.getElementById('chatForm');
+    const chatInput = document.getElementById('chatInput');
+    const chatMessages = document.getElementById('chatMessages');
+
+    function openChat() {
+      chatPanel.classList.add('open');
+      chatPanel.setAttribute('aria-hidden', 'false');
+      chatInput.focus();
+    }
+
+    function closeChat() {
+      chatPanel.classList.remove('open');
+      chatPanel.setAttribute('aria-hidden', 'true');
+    }
+
+    function addMessage(text, sender) {
+      const message = document.createElement('div');
+      message.className = `message ${sender}`;
+      message.textContent = text;
+      chatMessages.appendChild(message);
+      chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
+
+    function getBotReply(input) {
+      const message = input.toLowerCase();
+      if (message.includes('ring') || message.includes('necklace') || message.includes('bracelet') || message.includes('earring')) {
+        return 'Our curated collections include rings, necklaces, bracelets, and earrings. Would you like a recommendation?';
+      }
+      if (message.includes('price') || message.includes('cost') || message.includes('budget')) {
+        return 'Prices vary by design and material. Call 8121575039 for the most accurate pricing details.';
+      }
+      if (message.includes('delivery') || message.includes('shipping')) {
+        return 'We offer worldwide shipping with fast handling. Ask me for delivery estimates to your location.';
+      }
+      if (message.includes('gift') || message.includes('present')) {
+        return 'A personalized jewelry gift is a timeless choice. Tell me the occasion and I can suggest the perfect piece.';
+      }
+      return 'Thanks for your question! For direct support, please call 8121575039 or ask me about our collections.';
+    }
+
+    chatToggle.addEventListener('click', openChat);
+    chatClose.addEventListener('click', closeChat);
+
+    chatForm.addEventListener('submit', function (event) {
+      event.preventDefault();
+      const userText = chatInput.value.trim();
+      if (!userText) return;
+      addMessage(userText, 'user');
+      chatInput.value = '';
+      setTimeout(() => addMessage(getBotReply(userText), 'bot'), 500);
+    });
+  </script>
+</body>
+</html>
